@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Badge — Komponen Universitas Maritim</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../tailwind.config.js"></script>
+</head>
+<body class="bg-soft-gray text-light-on-surface p-gutter-xl font-body">
+  <main class="max-w-5xl mx-auto space-y-gutter-xl">
+    <header><h1 class="font-headline text-headline-md text-deep-navy">Badge</h1><p class="text-body-sm text-light-on-surface-variant">Kategori: Feedback • Sumber: Google Stitch Design System</p></header>
+    <section class="rounded-md border border-light-outline-variant bg-pure-white p-gutter-lg space-y-gutter-md">
+      <h2 class="font-title text-title-md text-light-on-surface">Status & Semantic</h2>
+      <div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: badge-success -->
+      <span
+        data-component-id="badge-success"
+        data-component-type="badge"
+        data-component-variant="success"
+        role="status"
+        class="inline-flex items-center gap-gutter-xs rounded-full bg-success-tint px-gutter-md py-gutter-xs font-label text-label-md text-success"
+      >
+        <span data-design-text-token="label-md">Berlangsung</span>
+      </span>
+
+      <!-- COMPONENT: badge-status -->
+      <span
+        data-component-id="badge-status"
+        data-component-type="badge"
+        data-component-variant="status"
+        role="status"
+        class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container px-gutter-md py-gutter-xs font-label text-label-md text-light-on-secondary-container"
+      >
+        <span data-design-text-token="label-md">Terjadwal</span>
+      </span>
+
+      <!-- COMPONENT: badge-warning -->
+      <span
+        data-component-id="badge-warning"
+        data-component-type="badge"
+        data-component-variant="warning"
+        role="status"
+        class="inline-flex items-center gap-gutter-xs rounded-full bg-light-tertiary-container px-gutter-md py-gutter-xs font-label text-label-md text-light-on-tertiary-container"
+      >
+        <span data-design-text-token="label-md">Akreditasi Unggul</span>
+      </span>
+    </div>
+    </section>
+    <section class="rounded-md border border-light-outline-variant bg-pure-white p-gutter-lg space-y-gutter-md">
+      <h2 class="font-title text-title-md text-light-on-surface">Numeric</h2>
+      <div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: badge-numeric -->
+      <span
+        data-component-id="badge-numeric"
+        data-component-type="badge"
+        data-component-variant="numeric"
+        role="status"
+        class="inline-flex items-center justify-center min-w-6 h-6 rounded-full bg-light-primary px-gutter-sm font-label text-label-sm text-light-on-primary tabular-nums"
+      >
+        <span data-design-text-token="label-sm">3</span>
+      </span>
+    </div>
+    </section>
+    <section class="rounded-md border border-light-outline-variant bg-pure-white p-gutter-lg space-y-gutter-md">
+      <h2 class="font-title text-title-md text-light-on-surface">Dot</h2>
+      <div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: badge-dot -->
+      <span
+        data-component-id="badge-dot"
+        data-component-type="badge"
+        data-component-variant="dot"
+        role="status"
+        aria-label="Aktivitas baru"
+        class="inline-block w-2.5 h-2.5 rounded-full bg-success"
+      >
+      </span>
+    </div>
+    </section>
+  </main>
+</body>
+</html>

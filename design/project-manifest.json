@@ -1,0 +1,157 @@
+{
+  "project": {
+    "id": "9251875442398632461",
+    "resourceName": "projects/9251875442398632461",
+    "title": "Universitas_Maritim",
+    "visibility": "PRIVATE",
+    "projectType": "DESIGN_V2",
+    "origin": "WEB",
+    "createTime": "2026-12-25T16:20:09.326583Z",
+    "updateTime": "2026-12-25T16:50:19.747977Z"
+  },
+  "designSystem": {
+    "resourceName": "assets/canvas_node_node_10009100253966534030",
+    "displayName": "Universitas Maritim — Design System",
+    "designMdPath": "DESIGN.md",
+    "tokensPath": "design/tokens.json",
+    "tailwindConfigPath": "design/tailwind.config.js",
+    "components": [
+      {
+        "id": "badge",
+        "name": "Badge",
+        "category": "Feedback",
+        "filePath": "design/components/badge.html",
+        "variants": [
+          "Status & Semantic",
+          "Numeric",
+          "Dot"
+        ]
+      },
+      {
+        "id": "button",
+        "name": "Button",
+        "category": "Actions",
+        "filePath": "design/components/button.html",
+        "variants": [
+          "Primary & Secondary",
+          "Icon",
+          "With Icon"
+        ]
+      },
+      {
+        "id": "card",
+        "name": "Card",
+        "category": "Containment",
+        "filePath": "design/components/card.html",
+        "variants": [
+          "Elevated",
+          "Action",
+          "Interactive"
+        ]
+      },
+      {
+        "id": "typography",
+        "name": "Typography",
+        "category": "Components",
+        "filePath": "design/components/typography.html",
+        "variants": [
+          "Display",
+          "Body",
+          "Label"
+        ]
+      }
+    ]
+  },
+  "screens": [
+    {
+      "id": "node_16638500570436314300",
+      "resourceName": "projects/9251875442398632461/screens/node_16638500570436314300",
+      "title": "Beranda — Universitas Maritim",
+      "deviceType": "DESKTOP",
+      "screenType": "DESIGN",
+      "width": 1280,
+      "height": 4669,
+      "exportedHtml": "design/screens/beranda.html",
+      "imagesExtracted": [
+        "hero_maritime_ship.jpg",
+        "rector_portrait.jpg",
+        "facility_simulator.jpg",
+        "facility_engine_lab.jpg",
+        "facility_pier.jpg",
+        "facility_dormitory.jpg",
+        "news_cadets.jpg"
+      ]
+    },
+    {
+      "id": "node_15701879178932976244",
+      "resourceName": "projects/9251875442398632461/screens/node_15701879178932976244",
+      "title": "Pelatihan Bahari & Jadwal Kapal Latih",
+      "deviceType": "DESKTOP",
+      "screenType": "DESIGN",
+      "width": 1280,
+      "height": 1735,
+      "exportedHtml": "design/screens/pelatihan-bahari.html",
+      "imagesExtracted": []
+    }
+  ],
+  "assets": {
+    "canvasPreview": {
+      "path": "design/assets/stitch-canvas-preview.png",
+      "mimeType": "image/png",
+      "width": 2560,
+      "height": 1600,
+      "sizeBytes": 338275
+    },
+    "images": [
+      {
+        "filename": "hero_maritime_ship.jpg",
+        "path": "design/images/hero_maritime_ship.jpg",
+        "mimeType": "image/jpeg",
+        "sizeBytes": 860571,
+        "alt": "Kapal latih dan kawasan kampus tepi laut Universitas Maritim"
+      },
+      {
+        "filename": "rector_portrait.jpg",
+        "path": "design/images/rector_portrait.jpg",
+        "mimeType": "image/jpeg",
+        "sizeBytes": 675061,
+        "alt": "Prof. Dr. Capt. Hendra Wijaya, M.Mar., Rektor Universitas Maritim"
+      },
+      {
+        "filename": "facility_simulator.jpg",
+        "path": "design/images/facility_simulator.jpg",
+        "mimeType": "image/jpeg",
+        "sizeBytes": 819038,
+        "alt": "Ruang Simulator Navigasi Bridge 360 derajat"
+      },
+      {
+        "filename": "facility_engine_lab.jpg",
+        "path": "design/images/facility_engine_lab.jpg",
+        "mimeType": "image/jpeg",
+        "sizeBytes": 899333,
+        "alt": "Laboratorium Permesinan Kapal dengan mesin diesel dan panel kontrol"
+      },
+      {
+        "filename": "facility_pier.jpg",
+        "path": "design/images/facility_pier.jpg",
+        "mimeType": "image/jpeg",
+        "sizeBytes": 944295,
+        "alt": "Dermaga Latih Universitas Maritim dengan perahu praktik taruna"
+      },
+      {
+        "filename": "facility_dormitory.jpg",
+        "path": "design/images/facility_dormitory.jpg",
+        "mimeType": "image/jpeg",
+        "sizeBytes": 978486,
+        "alt": "Gedung Asrama Taruna Universitas Maritim yang bersih dan modern"
+      },
+      {
+        "filename": "news_cadets.jpg",
+        "path": "design/images/news_cadets.jpg",
+        "mimeType": "image/jpeg",
+        "sizeBytes": 834715,
+        "alt": "Taruna Universitas Maritim mengikuti pelatihan navigasi di geladak kapal latih"
+      }
+    ]
+  }
+}

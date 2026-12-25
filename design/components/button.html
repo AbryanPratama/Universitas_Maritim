@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Button — Komponen Universitas Maritim</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../tailwind.config.js"></script>
+</head>
+<body class="bg-soft-gray text-light-on-surface p-gutter-xl font-body">
+  <main class="max-w-5xl mx-auto space-y-gutter-xl">
+    <header><h1 class="font-headline text-headline-md text-deep-navy">Button</h1><p class="text-body-sm text-light-on-surface-variant">Kategori: Actions • Sumber: Google Stitch Design System</p></header>
+    <section class="rounded-md border border-light-outline-variant bg-pure-white p-gutter-lg space-y-gutter-md">
+      <h2 class="font-title text-title-md text-light-on-surface">Primary & Secondary</h2>
+      <div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: button-primary -->
+      <button
+        data-component-id="button-primary"
+        data-component-type="button"
+        data-component-variant="primary"
+        type="button"
+        class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-primary px-gutter-lg py-gutter-md font-label text-label-lg text-light-on-primary shadow-sm transition-colors duration-state-change ease-state-change hover:bg-navy-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-blue focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed"
+      >
+        <span data-design-text-token="label-lg">Lihat Jadwal Kapal Latih</span>
+      </button>
+
+      <!-- COMPONENT: button-secondary -->
+      <button
+        data-component-id="button-secondary"
+        data-component-type="button"
+        data-component-variant="secondary"
+        type="button"
+        class="inline-flex items-center justify-center gap-gutter-sm rounded-md border border-light-outline-variant bg-light-surface px-gutter-lg py-gutter-md font-label text-label-lg text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-blue focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed"
+      >
+        <span data-design-text-token="label-lg">Jelajahi Program Studi</span>
+      </button>
+
+      <div class="flex flex-col items-center gap-gutter-xs">
+        <span class="font-label text-label-sm text-light-on-surface-variant">Disabled</span>
+        <!-- COMPONENT: button-primary-disabled -->
+        <button
+          data-component-id="button-primary-disabled"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          disabled
+          class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-primary px-gutter-lg py-gutter-md font-label text-label-lg text-light-on-primary opacity-50 cursor-not-allowed"
+        >
+          <span data-design-text-token="label-lg">Tidak Tersedia</span>
+        </button>
+      </div>
+    </div>
+    </section>
+    <section class="rounded-md border border-light-outline-variant bg-pure-white p-gutter-lg space-y-gutter-md">
+      <h2 class="font-title text-title-md text-light-on-surface">Icon</h2>
+      <div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: button-icon -->
+      <button
+        data-component-id="button-icon"
+        data-component-type="button"
+        data-component-variant="icon"
+        type="button"
+        aria-label="Tutup dialog"
+        class="inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-blue"
+      >
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </div>
+    </section>
+    <section class="rounded-md border border-light-outline-variant bg-pure-white p-gutter-lg space-y-gutter-md">
+      <h2 class="font-title text-title-md text-light-on-surface">With Icon</h2>
+      <div class="flex flex-wrap items-center gap-gutter-md">
+      <!-- COMPONENT: button-with-icon -->
+      <button
+        data-component-id="button-with-icon"
+        data-component-type="button"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center justify-center gap-gutter-sm rounded-md bg-light-secondary px-gutter-lg py-gutter-md font-label text-label-lg text-light-on-secondary shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-blue focus-visible:ring-offset-2"
+      >
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_boat</span>
+        <span data-design-text-token="label-lg">Jadwal Kapal Latih</span>
+      </button>
+    </div>
+    </section>
+  </main>
+</body>
+</html>

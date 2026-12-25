@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card — Komponen Universitas Maritim</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="../tailwind.config.js"></script>
+</head>
+<body class="bg-soft-gray text-light-on-surface p-gutter-xl font-body">
+  <main class="max-w-5xl mx-auto space-y-gutter-xl">
+    <header><h1 class="font-headline text-headline-md text-deep-navy">Card</h1><p class="text-body-sm text-light-on-surface-variant">Kategori: Containment • Sumber: Google Stitch Design System</p></header>
+    <section class="rounded-md border border-light-outline-variant bg-pure-white p-gutter-lg space-y-gutter-md">
+      <h2 class="font-title text-title-md text-light-on-surface">Elevated</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: card-elevated -->
+      <article
+        data-component-id="card-elevated"
+        data-component-type="card"
+        data-component-variant="elevated"
+        class="flex flex-col rounded-md border border-light-outline-variant bg-light-surface p-gutter-lg shadow-sm"
+      >
+        <header class="mb-gutter-md">
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Simulator Navigasi Bridge</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">Standar STCW Internasional</p>
+        </header>
+        <div class="w-full h-44 rounded-sm bg-light-surface-container mb-gutter-md flex items-center justify-center border border-light-outline-variant">
+          <span class="material-symbols-outlined text-headline-lg text-light-secondary" aria-hidden="true">explore</span>
+        </div>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Simulasi olah gerak kapal 360 derajat dengan konsol radar ARPA dan ECDIS terkini.
+          </p>
+        </div>
+      </article>
+    </div>
+    </section>
+    <section class="rounded-md border border-light-outline-variant bg-pure-white p-gutter-lg space-y-gutter-md">
+      <h2 class="font-title text-title-md text-light-on-surface">Action</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: card-action -->
+      <article
+        data-component-id="card-action"
+        data-component-type="card"
+        data-component-variant="action"
+        class="flex flex-col justify-between rounded-md border border-light-outline-variant bg-light-surface p-gutter-lg shadow-sm"
+      >
+        <div>
+          <header class="mb-gutter-sm">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pelayaran Dasar Taruna</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">KM Latih Samudra Jaya I</p>
+          </header>
+          <div class="mb-gutter-lg">
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Pelatihan praktik navigasi pesisir dan keselamatan laut bagi taruna semester III.
+            </p>
+          </div>
+        </div>
+        <footer class="pt-gutter-md border-t border-light-outline-variant flex items-center justify-between">
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Lihat Detail Jadwal</span>
+          <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">arrow_forward</span>
+        </footer>
+      </article>
+    </div>
+    </section>
+    <section class="rounded-md border border-light-outline-variant bg-pure-white p-gutter-lg space-y-gutter-md">
+      <h2 class="font-title text-title-md text-light-on-surface">Interactive</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: card-interactive -->
+      <a
+        href="#program-studi"
+        data-component-id="card-interactive"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="group flex flex-col rounded-md border border-light-outline-variant bg-light-surface p-gutter-lg shadow-sm transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-blue"
+      >
+        <header class="mb-gutter-sm">
+          <h3 class="font-title text-title-lg text-light-on-surface group-hover:text-light-secondary transition-colors duration-state-change" data-design-text-token="title-lg">S1 / D-IV Nautika</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">Akreditasi Unggul • ANT-III</p>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Mempersiapkan perwira dek profesional dengan kompetensi navigasi modern dan hukum maritim.
+          </p>
+        </div>
+      </a>
+
+      <!-- COMPONENT: card-interactive-2 -->
+      <div
+        role="button"
+        tabindex="0"
+        data-component-id="card-interactive-2"
+        data-component-type="card"
+        data-component-variant="interactive"
+        class="group flex flex-col rounded-md border border-light-outline-variant bg-light-surface-container p-gutter-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean-blue cursor-pointer"
+      >
+        <header class="mb-gutter-sm">
+          <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pengumuman Akademik</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">18 Januari 2027</p>
+        </header>
+        <div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Registrasi ulang taruna semester genap dan verifikasi sertifikat BST dibuka hingga akhir bulan.
+          </p>
+        </div>
+      </div>
+    </div>
+    </section>
+  </main>
+</body>
+</html>
