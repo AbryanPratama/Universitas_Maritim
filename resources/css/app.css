@@ -1,0 +1,145 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+/* Sistem Desain Universitas Maritim (DESIGN.md) — Tailwind CSS v4 */
+@theme {
+    --color-deep-navy: #0F172A;
+    --color-ocean-blue: #0284C7;
+    --color-warm-gold: #F5B700;
+    --color-pure-white: #FFFFFF;
+    --color-soft-gray: #F8FAFC;
+    --color-navy-muted: #283044;
+    --color-ocean-tint: #E7F2FF;
+    --color-gold-tint: #FEF3C7;
+    --color-success: #047857;
+    --color-on-success: #FFFFFF;
+    --color-success-tint: #ECFDF5;
+    --color-warning: #B45309;
+    --color-on-warning: #FFFFFF;
+    --color-error: #BA1A1A;
+    --color-on-error: #FFFFFF;
+    --color-light-primary: #0F172A;
+    --color-light-on-primary: #FFFFFF;
+    --color-light-primary-container: #DAE2FD;
+    --color-light-on-primary-container: #131B2E;
+    --color-light-secondary: #006398;
+    --color-light-on-secondary: #FFFFFF;
+    --color-light-secondary-container: #E7F2FF;
+    --color-light-on-secondary-container: #001D31;
+    --color-light-tertiary: #904D00;
+    --color-light-on-tertiary: #FFFFFF;
+    --color-light-tertiary-container: #FFEDE3;
+    --color-light-on-tertiary-container: #2F1500;
+    --color-light-surface: #FFFFFF;
+    --color-light-surface-container: #F8FAFC;
+    --color-light-surface-container-high: #F1F5F9;
+    --color-light-on-surface: #0F172A;
+    --color-light-on-surface-variant: #38485D;
+    --color-light-outline: #68788F;
+    --color-light-outline-variant: #E2E8F0;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-full: 9999px;
+
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section: 64px;
+    --spacing-section-lg: 80px;
+    --spacing-page-margin: 32px;
+
+    --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-headline: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-title: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-label: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+    --text-display-lg: 48px;
+    --text-display-lg--line-height: 56px;
+    --text-display-lg--letter-spacing: -0.5px;
+    --text-display-lg--font-weight: 700;
+    --text-display-lg-mobile: 32px;
+    --text-display-lg-mobile--line-height: 40px;
+    --text-display-lg-mobile--letter-spacing: -0.25px;
+    --text-display-lg-mobile--font-weight: 700;
+    --text-headline-lg: 36px;
+    --text-headline-lg--line-height: 44px;
+    --text-headline-lg--letter-spacing: -0.25px;
+    --text-headline-lg--font-weight: 700;
+    --text-headline-lg-mobile: 28px;
+    --text-headline-lg-mobile--line-height: 36px;
+    --text-headline-lg-mobile--letter-spacing: -0.2px;
+    --text-headline-lg-mobile--font-weight: 700;
+    --text-headline-md: 28px;
+    --text-headline-md--line-height: 36px;
+    --text-headline-md--letter-spacing: -0.2px;
+    --text-headline-md--font-weight: 700;
+    --text-headline-sm: 22px;
+    --text-headline-sm--line-height: 30px;
+    --text-headline-sm--font-weight: 600;
+    --text-title-lg: 20px;
+    --text-title-lg--line-height: 28px;
+    --text-title-lg--font-weight: 600;
+    --text-title-md: 16px;
+    --text-title-md--line-height: 24px;
+    --text-title-md--font-weight: 600;
+    --text-body-lg: 18px;
+    --text-body-lg--line-height: 28px;
+    --text-body-md: 16px;
+    --text-body-md--line-height: 24px;
+    --text-body-sm: 14px;
+    --text-body-sm--line-height: 20px;
+    --text-label-lg: 14px;
+    --text-label-lg--line-height: 20px;
+    --text-label-lg--letter-spacing: 0.1px;
+    --text-label-lg--font-weight: 600;
+    --text-label-md: 12px;
+    --text-label-md--line-height: 16px;
+    --text-label-md--letter-spacing: 0.2px;
+    --text-label-md--font-weight: 600;
+    --text-label-sm: 12px;
+    --text-label-sm--line-height: 16px;
+    --text-label-sm--letter-spacing: 0.3px;
+    --text-label-sm--font-weight: 600;
+}
+
+@utility duration-state-change {
+    transition-duration: 150ms;
+    transition-timing-function: ease-out;
+}
+
+@utility duration-surface-enter {
+    transition-duration: 250ms;
+    transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+[hidden],
+[x-cloak] {
+    display: none !important;
+}
+
+body {
+    overflow-x: hidden;
+}

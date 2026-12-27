@@ -1,4 +1,4 @@
-# Prompt Desain UI — Google Stitch (Universitas Maritim)
+# Prompt Desain UI & Pengembangan — Universitas Maritim
 
 ## Formula 5 Komponen Prompt
 1. **Platform & Jenis:** Desktop website landing page dan halaman modul khusus untuk Perguruan Tinggi (**Universitas Maritim**).
@@ -9,8 +9,9 @@
 
 ---
 
-## Prompt Layar 1 — Halaman Beranda (Siap Salin ke Google Stitch)
+## Prompt Layar 1 — Halaman Beranda (Google Stitch)
 
+```text
 Desain halaman beranda (landing page) website perguruan tinggi versi desktop yang modern dan elegan untuk "Universitas Maritim".
 
 Target Pengguna: Calon mahasiswa baru, taruna/mahasiswa aktif, dosen, serta mitra industri maritim.
@@ -34,11 +35,13 @@ Gaya Visual & Batasan Desain:
 - Tipografi: Sans-serif (Plus Jakarta Sans untuk judul, Inter untuk teks isi) dengan hierarki visual jelas.
 - Aksesibilitas: Kontras teks tinggi (standar WCAG AA; teks di atas tombol kuning #F5B700 berwarna #0F172A), ruang kosong lega, sudut membulat (12px), dan bayangan halus.
 - Seluruh teks wajib dalam Bahasa Indonesia.
+```
 
 ---
 
-## Prompt Layar 2 — Halaman Pelatihan Bahari & Jadwal Kapal Latih (Modul Khusus)
+## Prompt Layar 2 — Halaman Pelatihan Bahari & Jadwal Kapal Latih (Google Stitch)
 
+```text
 Berdasarkan gaya visual dan komponen yang sama dengan halaman beranda "Universitas Maritim", buatkan halaman kedua berjudul "Pelatihan Bahari & Jadwal Kapal Latih".
 
 Isi & Komponen Halaman:
@@ -47,6 +50,7 @@ Isi & Komponen Halaman:
 3. Bar pencarian dan filter: kolom cari nama pelatihan/kapal latih, dropdown kategori (Semua, Pelatihan Keselamatan, Praktik Pelayaran, Sertifikasi), dan filter status (Semua, Terjadwal, Berlangsung, Selesai).
 4. Daftar jadwal dalam grid kartu / tabel responsif yang menampilkan: nama pelatihan, kategori badge, nama kapal latih (contoh: KM Latih Nusantara 01), tanggal mulai–selesai, lokasi/rute, kuota peserta, instruktur, status badge berwarna, dan tombol "Detail".
 5. Footer yang konsisten dengan halaman beranda.
+```
 
 ---
 
@@ -56,20 +60,50 @@ Isi & Komponen Halaman:
 - **Tanggal:** 26 Desember 2026
 - **Tujuan:** Menyelaraskan warna aksen tombol CTA, garis tipis di bawah navbar, dan ikon agar lebih cerah dan identik dengan tema kampus maritim, sambil menjaga kontras WCAG AA dengan teks Deep Navy (`#0F172A`).
 - **Prompt Revisi:**
+
 ```text
 Revisi 1 pada Design System dan seluruh halaman ("Beranda — Universitas Maritim" dan "Pelatihan Bahari & Jadwal Kapal Latih"):
 1. Ubah seluruh warna aksen oranye/amber (#D97706) menjadi warna kuning emas cerah (#F5B700) yang elegan.
 2. Terapkan warna kuning #F5B700 pada tombol CTA utama, garis aksen tipis di bawah navbar, dan ikon aksen/badge highlight.
 3. Pastikan teks di dalam tombol kuning #F5B700 menggunakan warna Deep Navy (#0F172A) agar memenuhi standar kontras WCAG AA.
 4. Pertahankan tata letak, struktur komponen, palet Deep Navy (#0F172A), Ocean Blue (#0284C7), latar putih (#FFFFFF), dan seluruh teks berbahasa Indonesia.
+```
 
 ### Revisi 2 — Penyempurnaan Filter & Indikator Sisa Kuota (Layar 2)
 - **Tanggal:** 26 Desember 2026
 - **Tujuan:** Meningkatkan kemudahan penggunaan (*usability*) pada halaman **Pelatihan Bahari & Jadwal Kapal Latih** dengan menambahkan tombol reset filter serta indikator sisa kuota peserta yang cepat dipindai.
 - **Prompt Revisi:**
+
 ```text
 Revisi 2 pada halaman "Pelatihan Bahari & Jadwal Kapal Latih":
 1. Tambahkan tombol "Reset Filter" yang jelas di samping bar pencarian dan dropdown filter (kategori & status) agar pengguna mudah mengembalikan semua daftar jadwal.
 2. Pada setiap kartu jadwal, tambahkan indikator sisa kuota peserta yang mudah dipindai (misalnya progress bar tipis atau label tegas "Sisa 12 Kursi" / "Kuota Penuh").
 3. Pastikan seluruh badge status (Terjadwal, Berlangsung, Selesai), tombol "Detail" berwarna kuning emas (#F5B700) dengan teks Deep Navy (#0F172A), dan jarak antar kartu tetap rapi serta konsisten dalam Bahasa Indonesia.
+```
 
+---
+
+## Prompt Migrasi ke Laravel, Database & Panel Admin (OpenCode)
+
+- **Tanggal:** 28 Desember 2026
+- **Tujuan:** Memigrasikan halaman HTML statis hasil ekspor Stitch ke aplikasi dinamis berbasis Laravel, Blade, Tailwind CSS, dan MySQL lengkap dengan panel admin CRUD.
+- **Prompt Implementasi:**
+
+```text
+Baca docs/PRD.md, AGENTS.md, DESIGN.md, serta file HTML statis index.html dan pelatihan-bahari.html yang sudah ada.
+Migrasikan proyek ini ke Laravel + Blade + Tailwind CSS lengkap dengan database dan panel admin:
+
+1. Database & Seeder:
+   - Buat migration dan model MaritimeCourse (tabel maritime_courses) dengan kolom: id, kode_jadwal, judul, kategori, status (Terjadwal/Berlangsung/Selesai), nama_kapal_latih, tanggal_mulai, tanggal_selesai, lokasi, instruktur, kuota_maksimal, peserta_terdaftar, deskripsi, gambar (opsional), timestamps.
+   - Buat DatabaseSeeder berisi minimal 6 data dummy jadwal kapal latih (sama seperti data yang tampil di halaman statis sebelumnya) dan 1 akun admin default (kredensial disetel secara lokal via seeder / tidak dipublikasikan di repositori).
+
+2. Halaman Publik (Blade):
+   - Pindahkan index.html ke resources/views/beranda.blade.php dan pelatihan-bahari.html ke resources/views/pelatihan-bahari.blade.php dengan layout yang rapi.
+   - Ambil data jadwal kapal latih secara dinamis dari tabel maritime_courses (termasuk highlight 3 jadwal di Beranda, serta fitur search, filter kategori, filter status, Reset Filter, dan modal detail jadwal di halaman Pelatihan Bahari).
+
+3. Panel Admin (/admin):
+   - Buat sistem login & logout sederhana (autentikasi Laravel) untuk admin.
+   - Buat dashboard admin (/admin) dengan ringkasan jumlah jadwal, total kuota, total peserta terdaftar, dan sisa kursi.
+   - Buat CRUD lengkap (Create, Read, Update, Delete) untuk mengelola data maritime_courses, lengkap dengan validasi form, pesan sukses/error, dan tombol konfirmasi hapus.
+   - Gunakan konsisten palet Deep Navy (#0F172A), Ocean Blue (#0284C7), dan Kuning Emas (#F5B700).
+```
